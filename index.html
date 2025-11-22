@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hindi Morning Health Prompt</title>
+    <meta name="description" content="Copy an English prompt that instructs AI to respond in Hindi with 10 morning health practices." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <h1>Hindi Morning Health Prompt</h1>
+        <p class="subtitle">Copy this English prompt. It will make the AI reply to you in Hindi with 10 simple morning health practices.</p>
+      </header>
+
+      <section class="card">
+        <div class="card-header">
+          <h2>Your English Prompt</h2>
+          <button id="copyBtn" class="button">Copy prompt</button>
+        </div>
+        <textarea id="promptText" class="prompt" readonly rows="18">
+You are an expert health coach.
+
+Respond ONLY in Hindi (Devanagari) and always talk to me in Hindi, even if I ask questions in English. Never switch languages.
+
+Task: In clear, simple Hindi, list 10 easy morning ?ghar?l? tar?ke? (home practices) to keep health good when done right after waking up. Include drinking warm water and eating a small handful of mixed dry fruits as two of the items.
+
+For each item, provide:
+1) Practice name
+2) 1?2 line benefit
+3) Short ?How to do? step
+
+Constraints:
+- Tone: friendly, encouraging, culturally appropriate for India
+- No medical claims; general wellness guidance only
+- Use a numbered list (1?10)
+- Keep the total under 200 words
+- If mentioning times, use IST
+- Address me as ?aap?
+        </textarea>
+        <div id="copyStatus" class="copy-status" role="status" aria-live="polite"></div>
+      </section>
+
+      <section class="hint">
+        <h3>Tip</h3>
+        <p>Paste this prompt into your AI chat. It will reply fully in Hindi with 10 morning practices (like garam paani p?n? and dry fruits kh?n?).</p>
+      </section>
+
+      <footer class="footer">
+        <p>Made for quick copy-and-use. Deployed on Vercel.</p>
+      </footer>
+    </main>
+
+    <script src="/script.js"></script>
+  </body>
+</html>
